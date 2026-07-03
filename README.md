@@ -1,0 +1,1 @@
+# serializer-model-django
